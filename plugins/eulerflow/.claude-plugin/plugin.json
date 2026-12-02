@@ -8,7 +8,7 @@
     "url": "https://kalpna.ai"
   },
   "homepage": "https://kalpna.ai",
-  "license": "MIT",
+  "repository": "https://github.com/Kalpna-AI/eulerflow-plugins",
   "keywords": ["eulerflow", "mcp", "workflows", "rag", "agents", "medical-imaging"],
   "userConfig": {
     "server_url": {
