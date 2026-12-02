@@ -7,7 +7,9 @@
     "name": "Kalpna AI",
     "url": "https://kalpna.ai"
   },
-  "homepage": "https://kalpna.ai",
+  "homepage": "https://eulerflow.com",
+  "privacyPolicyUrl": "https://eulerflow.com/privacy",
+  "termsOfServiceUrl": "https://eulerflow.com/terms",
   "repository": "https://github.com/Kalpna-AI/eulerflow-plugins",
   "keywords": ["eulerflow", "mcp", "workflows", "rag", "agents", "medical-imaging"],
   "userConfig": {

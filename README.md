@@ -43,6 +43,12 @@ claude mcp add --transport http eulerflow https://<your-eulerflow>/api/v1/mcp \
   --header "Authorization: Bearer <token>"
 ```
 
+## Privacy and terms
+
+The plugin sends your requests to the EulerFlow address you configure, and
+nowhere else. See the [Privacy Policy](https://eulerflow.com/privacy) and the
+[Terms of Service](https://eulerflow.com/terms).
+
 ## Develop
 
 ```bash
