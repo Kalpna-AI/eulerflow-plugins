@@ -1,0 +1,15 @@
+{
+  "name": "eulerflow",
+  "description": "EulerFlow by Kalpna AI: build flows and run deployments from Claude Code",
+  "owner": {
+    "name": "Kalpna AI",
+    "url": "https://kalpna.ai"
+  },
+  "plugins": [
+    {
+      "name": "eulerflow",
+      "source": "./plugins/eulerflow",
+      "description": "Connects Claude Code to your EulerFlow workspace: design flows from EulerFlow's cards, save them as drafts, and run your deployed flows as tools"
+    }
+  ]
+}

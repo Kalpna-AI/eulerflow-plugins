@@ -1,0 +1,37 @@
+{
+  "name": "eulerflow",
+  "displayName": "EulerFlow",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to your EulerFlow workspace: design flows from EulerFlow's cards, save them as drafts for a person to test and deploy, and run deployed flows as tools.",
+  "author": {
+    "name": "Kalpna AI",
+    "url": "https://kalpna.ai"
+  },
+  "homepage": "https://kalpna.ai",
+  "license": "MIT",
+  "keywords": ["eulerflow", "mcp", "workflows", "rag", "agents", "medical-imaging"],
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "title": "EulerFlow address",
+      "description": "The address you open EulerFlow at, without a trailing slash, such as https://app.your-company.com. For an on-premise installation, its internal address.",
+      "required": true
+    },
+    "token": {
+      "type": "string",
+      "title": "EulerFlow token",
+      "description": "An account token from EulerFlow, Connect › API & MCP. Give it registry:read and flows:draft to build flows, and deployments:execute to run them.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "eulerflow": {
+      "type": "http",
+      "url": "${user_config.server_url}/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.token}"
+      }
+    }
+  }
+}
